@@ -55,7 +55,7 @@ export default function OfflinePage() {
               </motion.h1>
 
               <motion.p variants={FADE_UP} className="text-lg sm:text-xl text-[#615f5c] mb-10 max-w-xl leading-relaxed font-medium">
-                Built for schools that need a dependable system on the office computer. SchoolFoundry Offline keeps working when the internet is unavailable, so your team can record fees, protect scholarship students from exclusion, and print receipts without interruption.
+                Built for schools that need a dependable system on the office computer. SchoolFoundry Offline keeps working when the internet is unavailable, so your team can record fees, protect scholarship students from exclusion, issue tamper-proof cryptographic receipts, and verify payments offline without interruption.
               </motion.p>
 
               <motion.div variants={FADE_UP} className="flex flex-wrap gap-4 mb-4">
@@ -233,15 +233,19 @@ export default function OfflinePage() {
                   <div className="w-10 h-10 rounded-xl bg-[#fee3b5] flex items-center justify-center mb-4 text-[#fa5d00]">
                     <Zap className="w-5 h-5" />
                   </div>
-                  <p className="font-bold text-[16px] text-[#1d1e1c] mb-1">Lightning Fast Receipts</p>
-                  <p className="text-[13px] text-[#615f5c] leading-[1.6]">Print professional thermal receipts in under 2 seconds. No ink, no cartridges, just fast, clean prints every time.</p>
+                  <p className="font-bold text-[16px] text-[#1d1e1c] mb-1">Cryptographic Receipts &amp; QR</p>
+                  <p className="text-[13px] text-[#615f5c] leading-[1.6]">
+                    Prints professional thermal receipts in under 2 seconds. Every slip embeds a deterministic HMAC-SHA256 checksum (<code className="font-mono text-[11px] font-bold text-[#fa5d00]">VRF-XXXX</code>) and offline-scannable QR code to permanently eliminate counterfeit payment claims.
+                  </p>
                 </div>
                 <div>
                   <div className="w-10 h-10 rounded-xl bg-[#fee3b5] flex items-center justify-center mb-4 text-[#fa5d00]">
-                    <FileText className="w-5 h-5" />
+                    <ShieldCheck className="w-5 h-5" />
                   </div>
-                  <p className="font-bold text-[16px] text-[#1d1e1c] mb-1">Admissions &amp; Enrollment</p>
-                  <p className="text-[13px] text-[#615f5c] leading-[1.6]">Simple applications and clear approvals to manage new student intake.</p>
+                  <p className="font-bold text-[16px] text-[#1d1e1c] mb-1">Offline Gatekeeper Verifier</p>
+                  <p className="text-[13px] text-[#615f5c] leading-[1.6]">
+                    Exam invigilators and headmasters can validate paper receipts or QR codes on any offline terminal to instantly catch altered payment amounts and protect children at the gate.
+                  </p>
                 </div>
               </div>
             </div>
@@ -251,7 +255,7 @@ export default function OfflinePage() {
                 <Shield className="w-5 h-5" />
               </div>
               <p className="font-bold text-[16px] text-[#1d1e1c] mb-1">Security &amp; User Management</p>
-              <p className="text-[13px] text-[#615f5c] leading-[1.6]">Configurable roles and permissions. Your records never leave your school premises.</p>
+              <p className="text-[13px] text-[#615f5c] leading-[1.6]">Configurable roles, supervisor-key voiding, and immutable audit logs. Your records never leave your school premises.</p>
             </div>
 
             <div className="sm:col-span-2 bg-white border border-[#c0bbb6]/40 rounded-[20px] p-7 shadow-[rgba(250,166,0,0.25)_6px_4px_24px_0px] hover:shadow-[rgba(250,166,0,0.35)_8px_6px_32px_0px] transition-all">
@@ -305,7 +309,7 @@ export default function OfflinePage() {
               { title: 'No internet required', body: "Many Southern African schools operate in areas with unreliable or no internet. SchoolFoundry Offline works perfectly in those conditions." },
               { title: 'Total data privacy', body: "Your school's financial and student data never leaves your premises. No third-party servers, no data mining, no risk." },
               { title: 'One-time cost', body: "No monthly fees or subscriptions. Pay once and the system is yours forever. Built for schools with tight budgets." },
-              { title: 'Instant receipts', body: "Parents and guardians get a professional printed receipt the moment they pay. No more 'I paid but there's no proof' disputes." },
+              { title: 'Tamper-proof cryptographic receipts', body: "Parents get a cryptographic printed receipt with a unique HMAC verification checksum the moment they pay. Eliminates forged slips and ends 'I paid but there's no proof' disputes." },
             ].map(({ title, body }, idx) => (
               <div key={idx} className="bg-white border border-[#c0bbb6]/40 rounded-[20px] p-8 shadow-[rgba(250,166,0,0.25)_6px_4px_24px_0px] hover:shadow-[rgba(250,166,0,0.35)_8px_6px_32px_0px] transition-all cursor-default">
                 <p className="font-bold text-[17px] text-[#1d1e1c] mb-2">{title}</p>

@@ -66,7 +66,7 @@ function AnimatedCounter({ end, suffix = '', prefix = '' }: { end: number; suffi
 const IMPACT_STATS = [
   { end: 100, suffix: '%', label: 'Offline Resilience (Zero WiFi)', icon: Globe },
   { end: 0, suffix: ' Days', label: 'Exclusion for Sponsored Children', icon: ShieldCheck },
-  { end: 2, suffix: 's', label: 'Tamper-Evident Receipt Time', icon: Zap },
+  { end: 2, suffix: 's', label: 'Cryptographic Anti-Tamper Receipts', icon: Zap },
   { end: 100, suffix: '%', label: 'Open Source Digital Public Good', icon: School },
 ];
 
@@ -243,7 +243,7 @@ export default function AboutPage() {
                 The school had a computer. It even had a printer. But there was no internet, and every software solution they'd tried required a constant connection. In the confusion, students whose Constituency Development Fund (CDF) grants were delayed were being mistakenly sent home.
               </motion.p>
               <motion.p variants={FADE_UP} className="text-[15px] text-[#615f5c] leading-[1.8] mb-4">
-                That afternoon, the mission for SchoolFoundry was born: <strong className="text-[#1d1e1c]">a 100% offline system that shields sponsored learners, prints real receipts in 2 seconds, and is simple enough for anyone to use on day one.</strong>
+                That afternoon, the mission for SchoolFoundry was born: <strong className="text-[#1d1e1c]">a 100% offline system that shields sponsored learners, prints tamper-proof cryptographic receipts in 2 seconds, and is simple enough for anyone to use on day one.</strong>
               </motion.p>
               <motion.p variants={FADE_UP} className="text-[15px] text-[#615f5c] leading-[1.8]">
                 We built SchoolFoundry as an open-source Digital Public Good under the MIT License, ensuring every African school has free, sovereign access to modern financial tools.
@@ -308,9 +308,9 @@ export default function AboutPage() {
               <div className="w-10 h-10 rounded-xl bg-[#fee3b5] flex items-center justify-center mb-4 text-[#fa5d00] group-hover:scale-110 transition-transform duration-300">
                 <Receipt className="w-5 h-5" />
               </div>
-              <p className="font-bold text-[17px] text-[#1d1e1c] mb-2">Financial Transparency</p>
+              <p className="font-bold text-[17px] text-[#1d1e1c] mb-2">Cryptographic Financial Integrity</p>
               <p className="text-[14px] text-[#615f5c] leading-[1.6]">
-                Every cash payment, mobile money transfer, and bank slip generates an instant 2-second thermal receipt. Eliminates fee disputes and ensures parents have official proof.
+                Every payment generates an instant 2-second thermal receipt with a deterministic HMAC-SHA256 checksum and offline QR code. Eliminates fee disputes, detects paper slip tampering, and gives parents unforgeable proof of payment.
               </p>
             </motion.div>
 

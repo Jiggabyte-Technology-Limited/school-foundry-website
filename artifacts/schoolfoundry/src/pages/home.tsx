@@ -390,7 +390,7 @@ export default function Home() {
                     Cash &amp; Receipt Disputes
                   </h4>
                   <p className="text-[14px] text-[#615f5c] leading-[1.65]" style={{ letterSpacing: '0.015em' }}>
-                    Handwritten paper receipts get lost, faded, or disputed. Parents are left without tamper-proof proof of payment, destroying trust between schools and their communities.
+                    Handwritten paper receipts get lost, faded, or fraudulently altered. School Foundry replaces paper books with HMAC-SHA256 cryptographic printed receipts with instant offline verification to permanently eliminate payment disputes.
                   </p>
                 </div>
               </div>
@@ -485,7 +485,7 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Pillar 3 Spotlight: 2-Second Thermal Receipts (5 Cols) */}
+            {/* Pillar 3 Spotlight: 2-Second Cryptographic Receipts (5 Cols) */}
             <div className="md:col-span-5 bg-white rounded-[24px] p-8 sm:p-10 border border-[#c0bbb6]/40 shadow-[rgba(250,166,0,0.22)_6px_6px_28px_0px] flex flex-col justify-between relative overflow-hidden">
               <div>
                 <div className="flex items-center justify-between mb-6">
@@ -493,21 +493,21 @@ export default function Home() {
                     <Printer className="w-6 h-6" />
                   </div>
                   <span className="px-3 py-1 rounded-full bg-[#fee3b5] text-[#fa5d00] font-mono text-xs font-bold uppercase tracking-wider">
-                    2 SECONDS
+                    HMAC-SHA256
                   </span>
                 </div>
                 <h4 className="text-2xl font-bold text-[#1d1e1c] mb-3" style={{ letterSpacing: '0.015em' }}>
-                  2-Second Thermal Receipts
+                  2-Sec Cryptographic Receipts
                 </h4>
                 <p className="text-[15px] text-[#615f5c] leading-[1.7] mb-6" style={{ letterSpacing: '0.015em' }}>
-                  Instant printing with unique receipt numbers and audit trails. Ink-free thermal technology that ends paper disputes and gives parents verifiable payment receipts.
+                  Instant printing with deterministic HMAC-SHA256 checksums (<code className="font-mono text-[11px] font-bold text-[#fa5d00]">VRF-XXXX</code>) and offline QR codes. Ends paper fraud and gives parents and gatekeepers verifiable proof of payment.
                 </p>
               </div>
 
               {/* Simulated Mini Thermal Paper Receipt */}
               <div className="p-3 rounded-lg bg-[#fff8f1] border border-dashed border-[#c0bbb6] text-center font-mono text-[11px] text-[#1d1e1c]">
                 <p className="font-bold uppercase tracking-wider">★ OFFICIAL SCHOOL RECEIPT ★</p>
-                <p className="text-[#615f5c]">RC-2024-0982 · VERIFIED ✓</p>
+                <p className="text-[#615f5c]">VRF-A9F2-3B4E-7C1D · VERIFIED ✓</p>
               </div>
             </div>
 
@@ -585,6 +585,7 @@ export default function Home() {
                     'Zero internet dependency to operate',
                     'Direct thermal printer support (USB/ESC-POS)',
                     'Automatic CDF and scholarship child protection',
+                    'HMAC-SHA256 anti-fraud cryptographic receipt verification',
                   ].map((item, i) => (
                     <div key={i} className="flex items-center gap-3 text-sm text-[#615f5c] font-medium">
                       <div className="w-5 h-5 rounded-full bg-[#fee3b5]/60 flex items-center justify-center text-[#fa5d00] text-xs font-bold shrink-0">✓</div>

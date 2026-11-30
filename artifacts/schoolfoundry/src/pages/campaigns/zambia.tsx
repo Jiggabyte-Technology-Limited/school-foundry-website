@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import {
   BarChart3,
@@ -189,7 +189,7 @@ export default function ZambiaCampaignPage() {
                   <h4 className="text-xl font-bold text-[#1d1e1c]">The Rural Potential</h4>
                 </div>
                 <p className="text-[#615f5c] leading-relaxed font-medium text-sm">
-                  Zambia's 7,995 Rural and 2,469 Remote schools are no longer "left behind." With our <strong>Offline Bundle</strong>, a school in Muchinga or Luapula can run a professional office with zero internet.
+                  Zambia's 7,995 Rural and 2,469 Remote schools are no longer "left behind." With our <strong>Offline Bundle</strong>, a school in Muchinga or Luapula can run a professional office, issue tamper-proof HMAC cryptographic receipts, and verify payments with zero internet.
                 </p>
               </div>
             </div>

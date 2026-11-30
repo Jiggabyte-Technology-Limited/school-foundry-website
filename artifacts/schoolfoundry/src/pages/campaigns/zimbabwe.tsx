@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 import { motion } from 'framer-motion';
 import {
   Map,
@@ -111,7 +111,7 @@ export default function ZimbabweCampaignPage() {
               sub: 'Of Primary Schools',
               icon: Map,
               color: 'text-[#fa5d00]',
-              desc: 'The offline bundle delivers zero-downtime operations without needing WiFi.'
+              desc: 'The offline bundle delivers zero-downtime operations and tamper-proof cryptographic receipts without needing WiFi.'
             }
           ].map((stat, i) => (
             <motion.div
